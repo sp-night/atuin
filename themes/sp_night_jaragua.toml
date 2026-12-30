@@ -14,9 +14,9 @@ name = "sp_night_jaragua"
 Base = "#d3dad5"
 Important = "#f2984a"
 Title = "#f2984a"
-Guidance = "#868b87"
-Annotation = "#868b87"
-Muted = "#707471"
+Guidance = "#9ca19d"
+Annotation = "#9ca19d"
+Muted = "#838784"
 
 # atuin reuses these beyond alerts. AlertWarn paints the letters a search matched.
 # AlertError paints the whole selected line as well as the duration of a command
@@ -32,4 +32,4 @@ SyntaxFlag = "#f5c66b"
 SyntaxString = "#79d488"
 SyntaxVariable = "#d3dad5"
 SyntaxOperator = "#60bfb8"
-SyntaxComment = "#868b87"
+SyntaxComment = "#9ca19d"
