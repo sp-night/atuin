@@ -1,0 +1,41 @@
+---
+spn:
+  version: "1.4.0"
+  matrix: [flavor]
+  filename: "themes/sp_night_{{ .Flavor }}.toml"
+---
+# SP Night — {{ .FlavorLabel }}
+# {{ .FlavorDesc }}
+#
+# Generated from the SP Night palette — do not edit by hand.
+# {{ .Repo }}
+#
+# install: {{ .Install }}
+# enable:  {{ .Activate }}   (under [theme] in config.toml)
+
+[theme]
+name = "sp_night_{{ .Flavor }}"
+
+[colors]
+Base = "{{ .R.ui.fg }}"
+Important = "{{ .R.ui.accent }}"
+Title = "{{ .R.ui.accent }}"
+Guidance = "{{ .R.ui.fg_dim }}"
+Annotation = "{{ .R.ui.fg_dim }}"
+Muted = "{{ .R.ui.fg_muted }}"
+
+# atuin reuses these beyond alerts. AlertWarn paints the letters a search matched.
+# AlertError paints the whole selected line as well as the duration of a command
+# that failed: in red, the line you are on would always look broken, so it takes
+# the signature colour, which is still plain to tell from the green of a success.
+AlertInfo = "{{ .R.diagnostic.ok }}"
+AlertWarn = "{{ .R.ui.match }}"
+AlertError = "{{ .R.ui.accent }}"
+
+# The command itself, coloured like the fish port.
+SyntaxCommand = "{{ .R.syntax.function }}"
+SyntaxFlag = "{{ .R.syntax.attribute }}"
+SyntaxString = "{{ .R.syntax.string }}"
+SyntaxVariable = "{{ .R.syntax.variable }}"
+SyntaxOperator = "{{ .R.syntax.operator }}"
+SyntaxComment = "{{ .R.syntax.comment }}"

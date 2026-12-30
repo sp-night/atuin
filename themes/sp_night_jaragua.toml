@@ -1,0 +1,35 @@
+# SP Night — Pico do Jaraguá
+# A mesma noite, vista do ponto mais alto da cidade. O escuro do noite girado para o verde da mata fechada — e a torre vermelha e branca acesa no topo.
+#
+# Generated from the SP Night palette — do not edit by hand.
+# https://github.com/sp-night/atuin
+#
+# install: ~/.config/atuin/themes/sp_night_jaragua.toml
+# enable:  name = "sp_night_jaragua"   (under [theme] in config.toml)
+
+[theme]
+name = "sp_night_jaragua"
+
+[colors]
+Base = "#d3dad5"
+Important = "#f2984a"
+Title = "#f2984a"
+Guidance = "#868b87"
+Annotation = "#868b87"
+Muted = "#707471"
+
+# atuin reuses these beyond alerts. AlertWarn paints the letters a search matched.
+# AlertError paints the whole selected line as well as the duration of a command
+# that failed: in red, the line you are on would always look broken, so it takes
+# the signature colour, which is still plain to tell from the green of a success.
+AlertInfo = "#79d488"
+AlertWarn = "#f5c66b"
+AlertError = "#f2984a"
+
+# The command itself, coloured like the fish port.
+SyntaxCommand = "#60bfb8"
+SyntaxFlag = "#f5c66b"
+SyntaxString = "#79d488"
+SyntaxVariable = "#d3dad5"
+SyntaxOperator = "#60bfb8"
+SyntaxComment = "#868b87"
