@@ -1,0 +1,35 @@
+# SP Night — Garoa
+# A mesma janela, vista através do chuvisco. Cinza chapado — a garoa não esfria a cidade, ela desbota.
+#
+# Generated from the SP Night palette — do not edit by hand.
+# https://github.com/sp-night/atuin
+#
+# install: ~/.config/atuin/themes/sp_night_garoa.toml
+# enable:  name = "sp_night_garoa"   (under [theme] in config.toml)
+
+[theme]
+name = "sp_night_garoa"
+
+[colors]
+Base = "#d0d6df"
+Important = "#f3a562"
+Title = "#f3a562"
+Guidance = "#9ca4af"
+Annotation = "#9ca4af"
+Muted = "#838a95"
+
+# atuin reuses these beyond alerts. AlertWarn paints the letters a search matched.
+# AlertError paints the whole selected line as well as the duration of a command
+# that failed: in red, the line you are on would always look broken, so it takes
+# the signature colour, which is still plain to tell from the green of a success.
+AlertInfo = "#98d4a3"
+AlertWarn = "#ebce8a"
+AlertError = "#f3a562"
+
+# The command itself, coloured like the fish port.
+SyntaxCommand = "#73c2c8"
+SyntaxFlag = "#ebce8a"
+SyntaxString = "#98d4a3"
+SyntaxVariable = "#d0d6df"
+SyntaxOperator = "#73c2c8"
+SyntaxComment = "#9ca4af"

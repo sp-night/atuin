@@ -1,0 +1,35 @@
+# SP Night — Noite Paulista
+# A cidade às 3h. O escuro azul-violeta do tokyodark, e o poste de sódio queimando quente por cima.
+#
+# Generated from the SP Night palette — do not edit by hand.
+# https://github.com/sp-night/atuin
+#
+# install: ~/.config/atuin/themes/sp_night_noite.toml
+# enable:  name = "sp_night_noite"   (under [theme] in config.toml)
+
+[theme]
+name = "sp_night_noite"
+
+[colors]
+Base = "#d3d7eb"
+Important = "#f2984a"
+Title = "#f2984a"
+Guidance = "#9fa2b3"
+Annotation = "#9fa2b3"
+Muted = "#878a97"
+
+# atuin reuses these beyond alerts. AlertWarn paints the letters a search matched.
+# AlertError paints the whole selected line as well as the duration of a command
+# that failed: in red, the line you are on would always look broken, so it takes
+# the signature colour, which is still plain to tell from the green of a success.
+AlertInfo = "#89d093"
+AlertWarn = "#f5c66b"
+AlertError = "#f2984a"
+
+# The command itself, coloured like the fish port.
+SyntaxCommand = "#5dbec4"
+SyntaxFlag = "#f5c66b"
+SyntaxString = "#89d093"
+SyntaxVariable = "#d3d7eb"
+SyntaxOperator = "#5dbec4"
+SyntaxComment = "#9fa2b3"
